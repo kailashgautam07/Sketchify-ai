@@ -1,0 +1,7 @@
+{
+  "name": "Sketchify AI",
+  "description": "A sophisticated web application that transforms your photos into hyper-realistic hand-drawn pencil and charcoal sketches using Gemini AI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
